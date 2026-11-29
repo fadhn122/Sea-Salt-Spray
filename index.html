@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SURAI Sea Salt Spray</title>
+  <meta name="description" content="Sea Salt Spray dengan garam laut, ekstrak lidah buaya, dan gliserin nabati. Wave lembut, tidak kaku, tidak lengket." />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-md sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><img src="img/logo.png" alt="SURAI" height="26" /></a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse justify-content-end" id="menu">
+      <ul class="navbar-nav align-items-md-center gap-md-3">
+        <li class="nav-item"><a class="nav-link" href="#bahan">Bahan</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cara-pakai">Cara pakai</a></li>
+        <li class="nav-item"><a class="nav-link" href="#proses">Proses</a></li>
+        <li class="nav-item"><a class="btn btn-surai btn-sm" href="#beli">Beli</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="py-5">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <h1 class="display-2">Rambut berombak, bau laut.</h1>
+        <p class="lead my-4">Sea Salt Spray dengan garam laut, ekstrak lidah buaya, dan gliserin nabati. Semprot, remas, biarkan kering. Hasilnya wave lembut yang tidak kaku dan tidak lengket.</p>
+        <div class="d-flex align-items-center gap-3 flex-wrap">
+          <strong class="fs-3">Mulai Rp18.000</strong>
+          <a href="#beli" class="btn btn-surai">Beli sekarang</a>
+        </div>
+      </div>
+      <div class="col-lg-5 text-center">
+        <img src="img/botol.jpg" class="foto-hero img-fluid" style="max-width: 330px" alt="Botol SURAI Sea Salt Spray 100 ml" />
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- BAHAN -->
+<section id="bahan">
+  <div class="container">
+    <h2 class="display-5 mb-5">Lima bahan, tanpa drama.</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4"><div class="card kartu h-100 p-4"><h3 class="h5">Air murni</h3><p class="mb-0">Basis larutan. Melarutkan garam dan bahan lain secara merata, ringan di rambut.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card kartu h-100 p-4"><h3 class="h5">Garam laut</h3><p class="mb-0">Memberi tekstur dan menahan bentuk (hold), seperti rambut setelah seharian di pantai.</p></div></div>
+      <div class="col-md-6 col-lg-4"><div class="card kartu h-100 p-4"><h3 class="h5">Ekstrak lidah buaya</h3><p class="mb-0">Menenangkan kulit kepala dan membuat rambut tidak lengket.</p></div></div>
+      <div class="col-md-6 col-lg-6"><div class="card kartu h-100 p-4"><h3 class="h5">Gliserin nabati</h3><p class="mb-0">Humektan penjaga kelembapan, supaya rambut tidak terasa kering atau kaku.</p></div></div>
+      <div class="col-md-6 col-lg-6"><div class="card kartu h-100 p-4"><h3 class="h5">Pengawet kosmetika</h3><p class="mb-0">Dipakai sesuai takaran aman untuk menjaga daya simpan produk berbasis air.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="pb-0">
+  <div class="container"><img src="img/banner.jpg" class="img-fluid rounded-4 w-100" alt="Botol dan dus SURAI" loading="lazy" /></div>
+</section>
+
+<!-- BELI -->
+<section id="beli">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-md-5 col-lg-4"><img src="img/tangan.jpg" class="img-fluid rounded-4" alt="SURAI dalam genggaman" loading="lazy" /></div>
+      <div class="col-md-7 col-lg-8">
+        <h2 class="display-5">Satu botol, satu gaya baru.</h2>
+        <p class="my-3">Gratis ongkir mulai 2 botol. Kirim ke seluruh Indonesia, tiba 2 sampai 4 hari.</p>
+        <div class="card kartu p-4">
+          <strong class="mb-2">Ukuran</strong>
+          <div class="d-flex gap-2 mb-3">
+            <input type="radio" class="btn-check" name="ukuran" id="u30" data-harga="18000" data-nama="30 ml" />
+            <label class="btn btn-ukuran" for="u30">30 ml<br /><small>Rp18.000</small></label>
+            <input type="radio" class="btn-check" name="ukuran" id="u100" data-harga="40000" data-nama="100 ml" checked />
+            <label class="btn btn-ukuran" for="u100">100 ml<br /><small>Rp40.000</small></label>
+          </div>
+          <label for="jumlah" class="mb-1"><strong>Jumlah</strong></label>
+          <input type="number" id="jumlah" class="form-control mb-3" style="max-width: 120px" value="1" min="1" max="20" />
+          <div class="d-flex align-items-center justify-content-between">
+            <strong class="fs-4" id="total"></strong>
+            <a id="pesan" class="btn btn-surai" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA PAKAI -->
+<section id="cara-pakai" class="bg-pasir">
+  <div class="container">
+    <h2 class="display-5 mb-5">Cara pakai, empat langkah.</h2>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3"><div class="bulat mb-3">1</div><h3 class="h5">Mulai dari rambut lembap</h3><p>Keringkan dengan handuk sampai tidak menetes. Rambut kering juga bisa.</p></div>
+      <div class="col-md-6 col-lg-3"><div class="bulat mb-3">2</div><h3 class="h5">Semprot merata</h3><p>Semprot dari jarak sekitar 15 cm, dari ujung ke tengah rambut. Sekitar 2 sampai 8 kali sesuai gelombang yang diinginkan.</p></div>
+      <div class="col-md-6 col-lg-3"><div class="bulat mb-3">3</div><h3 class="h5">Remas ke atas</h3><p>Remas (scrunch) dari ujung ke arah akar agar pola gelombang terbentuk.</p></div>
+      <div class="col-md-6 col-lg-3"><div class="bulat mb-3">4</div><h3 class="h5">Biarkan kering</h3><p>Keringkan alami atau diffuse sebentar. Jangan disisir saat mulai kering.</p></div>
+    </div>
+    <div class="alert mt-5 mb-0 rounded-4 border-0" style="background: var(--krem)"><strong>Tips.</strong> 100 ml untuk di rumah, 30 ml muat di tas. Hindari mata; bila terkena, bilas dengan air bersih. Simpan di tempat sejuk, jauh dari sinar matahari langsung.</div>
+  </div>
+</section>
+
+<!-- PROSES -->
+<section id="proses">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-5">
+        <h2 class="display-5">Dibuat dengan teliti, lima tahap.</h2>
+        <p class="mt-3">Setiap batch dicek sebelum dikemas. Kalau pH tidak sesuai, produk tidak kami jual.</p>
+      </div>
+      <div class="col-lg-7">
+        <div class="d-flex gap-3 mb-4"><div class="bulat">1</div><div><h3 class="h5">Persiapan dan penimbangan bahan</h3><p class="mb-0">Peralatan dan botol disterilisasi lebih dulu. Kelima bahan ditimbang presisi dengan timbangan digital agar daya tahan (hold) dan kelembapan konsisten.</p></div></div>
+        <div class="d-flex gap-3 mb-4"><div class="bulat">2</div><div><h3 class="h5">Pelarutan garam laut</h3><p class="mb-0">Garam ditambahkan bertahap ke air murni suhu ruang sambil diaduk perlahan sampai larut sempurna dan jernih tanpa endapan.</p></div></div>
+        <div class="d-flex gap-3 mb-4"><div class="bulat">3</div><div><h3 class="h5">Pencampuran pelembap dan pengawet</h3><p class="mb-0">Ekstrak lidah buaya dan gliserin nabati dimasukkan sebagai humektan, lalu pengawet sesuai takaran aman, diaduk sampai merata.</p></div></div>
+        <div class="d-flex gap-3 mb-4"><div class="bulat">4</div><div><h3 class="h5">Penyaringan dan cek pH</h3><p class="mb-0">Larutan disaring agar tidak menyumbat sprayer, lalu pH diuji dengan kertas indikator agar sesuai rentang pH fisiologis kulit kepala. Yang tidak lolos tidak dipasarkan.</p></div></div>
+        <div class="d-flex gap-3"><div class="bulat">5</div><div><h3 class="h5">Pengisian dan pengemasan</h3><p class="mb-0">Diisi ke botol semprot 100 ml dan 30 ml, ditutup rapat, lalu diberi label SURAI.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-pasir py-4">
+  <div class="container small">SURAI Sea Salt Spray &copy; 2026</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

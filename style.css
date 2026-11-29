@@ -1,0 +1,32 @@
+:root {
+  --hijau: #1c4b44;
+  --krem: #f7f1e4;
+  --pasir: #ebe1cd;
+  --bs-body-bg: var(--krem);
+  --bs-body-color: #173b36;
+  --bs-body-font-family: "Bricolage Grotesque", system-ui, sans-serif;
+}
+body { font-size: 17px; }
+h1, h2, h3 { font-weight: 800; letter-spacing: -0.03em; }
+section { padding: 72px 0; }
+.bg-pasir { background: var(--pasir); }
+.btn-surai {
+  --bs-btn-bg: var(--hijau);
+  --bs-btn-color: var(--krem);
+  --bs-btn-border-color: var(--hijau);
+  --bs-btn-hover-bg: #12332e;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-border-color: #12332e;
+  --bs-btn-active-bg: #12332e;
+  --bs-btn-active-color: #fff;
+  border-radius: 99px;
+  padding: 12px 28px;
+}
+.btn-check:checked + .btn-ukuran { background: var(--hijau); color: var(--krem); }
+.btn-ukuran { border: 1.5px solid var(--hijau); color: var(--hijau); border-radius: 16px; }
+.foto-hero { border-radius: 165px 165px 28px 28px; box-shadow: 0 30px 60px -30px rgba(18, 43, 38, .45); }
+.bulat { width: 44px; height: 44px; border-radius: 50%; background: var(--hijau); color: var(--krem); font-weight: 800; display: grid; place-items: center; flex: none; }
+.kartu { background: var(--pasir); border: 0; border-radius: 24px; }
+.navbar { background: color-mix(in srgb, var(--krem) 88%, transparent); backdrop-filter: blur(10px); }
+.display-2, .display-5 { font-weight: 800; letter-spacing: -0.03em; }
+.card h3 { font-weight: 800; }
